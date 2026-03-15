@@ -1,0 +1,14 @@
+# Raw Data
+
+The raw datasets used in this project are not included in this repository due to GitHub's file size limitations.
+
+Data sources include:
+
+* Kaggle Healthcare Treatment Dataset
+* IRDAI Insurance Data
+* Census India Sample Registration System (SRS)
+* Data.gov.in Healthcare Statistics
+* NABH Accredited Hospitals Data
+* State Health Expenditure Reports
+
+After downloading the datasets from the respective sources, place them in this directory before running the data preprocessing notebooks.

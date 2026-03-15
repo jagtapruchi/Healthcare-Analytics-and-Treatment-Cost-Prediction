@@ -1,0 +1,7 @@
+# Cleaned Data
+
+This directory contains processed datasets generated during the ETL stage.
+
+The cleaned datasets are produced by running the data preprocessing notebooks located in the `notebooks/` directory.
+
+Due to GitHub file size limits, the cleaned datasets are not included in this repository.
